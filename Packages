@@ -1,0 +1,15 @@
+Package: com.local.dualsense6
+Version: 2.8
+Architecture: iphoneos-arm
+Maintainer: Local
+Depends: mobilesubstrate, ch.ringwald.btstack, preferenceloader
+Filename: debs/DualSense6_2.8_iphoneos-arm.deb
+Size: 49448
+MD5sum: 5fb2c9cc733f8cdafff370b67702ee68
+SHA1: 6cb56787a48e53a21f6e455365c846692e4199a8
+SHA256: 77de8d228a8c67fa7fda45ce825e841d88ce17594070676d3afd12a9ad9e1b1d
+Section: Tweaks
+Description: Sony DualSense (PS5) Bluetooth controller for iOS 6 via BTstack with native GameController.framework (MFi for RetroArch & games), Settings panel, and Touch/iCade emulation.
+Author: Local
+Name: DualSense6
+
